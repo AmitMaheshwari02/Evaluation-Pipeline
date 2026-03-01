@@ -1,0 +1,12 @@
+2026-02-24 18:30:36,232 - RAGEvaluator - INFO - === Starting RAG Evaluation Pipeline ===
+2026-02-24 18:30:36,772 - RAGEvaluator - INFO - Evaluating Context Precision...
+2026-02-24 18:30:37,212 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-24 18:30:37,227 - RAGEvaluator - INFO - Evaluating Faithfulness...
+2026-02-24 18:30:37,546 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-24 18:30:37,547 - RAGEvaluator - INFO - Evaluating Answer Relevancy...
+2026-02-24 18:30:37,832 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-24 18:30:37,833 - RAGEvaluator - INFO - Context Precision: Score=1.0 | Reasoning: The provided context contains the highly relevant information needed to answer the question, including the capital of France (Paris) and its population (2.1 million residents).
+2026-02-24 18:30:37,835 - RAGEvaluator - INFO - Faithfulness: Score=1.0 | Reasoning: The generated answer is completely grounded in the provided context, as it accurately states that Paris is the capital of France and provides a population estimate that matches the information given in the context.
+2026-02-24 18:30:37,835 - RAGEvaluator - INFO - Answer Relevancy: Score=1.0 | Reasoning: The answer directly and concisely addresses the user's question by providing the capital of France as Paris and its population as 2.1 million people, without any unnecessary information or rambling.
+2026-02-24 18:30:37,836 - RAGEvaluator - INFO - Experiment 'RAG_Eval_v1' saved to local tracker (experiments.jsonl)
+2026-02-24 18:30:37,836 - RAGEvaluator - INFO - === Pipeline Completed. Average Score: 1.00 ===
